@@ -12,6 +12,15 @@
         <button class="btn" data-testid="export" type="button" @click="exportRows">
           导出{{ meta.name }}清单
         </button>
+        <button
+          v-if="meta.key === 'packing' || meta.key === 'shipment'"
+          class="btn"
+          data-testid="open-loading"
+          type="button"
+          @click="router.push({ name: 'loading' })"
+        >
+          装车核销工作台
+        </button>
       </div>
     </header>
 
